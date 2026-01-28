@@ -1,0 +1,201 @@
+# =============================================================================
+# Simple Donation Checkout - .gitignore
+# =============================================================================
+
+# =============================================================================
+# Operating System Files
+# =============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# =============================================================================
+# IDE and Editor Files
+# =============================================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PhpStorm, WebStorm, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.vim
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.#*
+
+# NetBeans
+nbproject/
+
+# =============================================================================
+# Dependencies
+# =============================================================================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Composer (uncomment if not committing vendor)
+# vendor/
+# composer.lock
+
+# =============================================================================
+# Build and Distribution
+# =============================================================================
+
+# Build directories
+/build/
+/dist/
+/release/
+
+# Compiled assets (if using build tools)
+*.min.js.map
+*.min.css.map
+
+# =============================================================================
+# WordPress Specific
+# =============================================================================
+
+# WordPress debug log
+debug.log
+error_log
+
+# WordPress uploads (if somehow in plugin directory)
+uploads/
+
+# =============================================================================
+# Environment and Configuration
+# =============================================================================
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Local configuration
+wp-config.php
+local-config.php
+*.local.php
+
+# =============================================================================
+# Testing
+# =============================================================================
+
+# PHPUnit
+/phpunit.xml
+.phpunit.result.cache
+/tests/coverage/
+/coverage/
+
+# Codeception
+/tests/_output/
+
+# =============================================================================
+# Logs and Temporary Files
+# =============================================================================
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+
+# =============================================================================
+# Documentation Build
+# =============================================================================
+
+# Generated docs
+/docs/_build/
+/docs/api/
+
+# =============================================================================
+# Package/Release Files
+# =============================================================================
+
+# ZIP files (plugin releases)
+*.zip
+
+# Tar files
+*.tar
+*.tar.gz
+*.tgz
+
+# =============================================================================
+# Miscellaneous
+# =============================================================================
+
+# Sass cache
+.sass-cache/
+
+# Grunt intermediate storage
+.grunt/
+
+# Bower
+bower_components/
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+
+# Database files
+*.sql
+*.sqlite
+*.db
+
+# Sensitive/credentials files
+credentials.json
+secrets.json
+*.secret
+
+# =============================================================================
+# Project Specific
+# =============================================================================
+
+# Local development notes
+TODO.local.md
+NOTES.md
+scratch/
