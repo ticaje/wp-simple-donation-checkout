@@ -1,0 +1,2901 @@
+# Spanish (Spain) translation for Simple Donation System
+# Copyright (C) 2026 Simple Donation System
+# This file is distributed under the same license as the Simple Donation System package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple Donation System 2.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-donation-"
+"system\n"
+"POT-Creation-Date: 2026-01-12 12:00:00+00:00\n"
+"PO-Revision-Date: 2026-01-12 12:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Manual\n"
+
+#: includes/class-donation-system.php:135
+msgid "Please select an amount"
+msgstr "Por favor selecciona una cantidad"
+
+#: includes/class-donation-system.php:136
+msgid "Please select frequency"
+msgstr "Por favor selecciona la frecuencia"
+
+#: includes/class-donation-system.php:137
+#: includes/class-donation-system.php:328
+msgid "Please select a payment method"
+msgstr "Por favor selecciona un método de pago"
+
+#: includes/class-donation-system.php:138
+msgid "Processing..."
+msgstr "Procesando..."
+
+#: includes/class-donation-system.php:139
+msgid "An error occurred. Please try again."
+msgstr "Ocurrió un error. Por favor inténtalo de nuevo."
+
+#: includes/class-donation-system.php:320
+msgid "Invalid amount"
+msgstr "Cantidad inválida"
+
+#: includes/class-donation-system.php:324
+msgid "Invalid email"
+msgstr "Email inválido"
+
+#: includes/class-donation-system.php:385
+msgid "Failed to create donation record"
+msgstr "Error al crear el registro de donación"
+
+#: includes/class-donation-system.php:401
+msgid ""
+"Recurring donations are only available with Credit/Debit Card payment method."
+msgstr ""
+"Las donaciones recurrentes solo están disponibles con el método de pago de "
+"Tarjeta de Crédito/Débito."
+
+#: includes/class-donation-system.php:440
+msgid "Invalid donation or order ID"
+msgstr "ID de donación o pedido inválido"
+
+#: includes/class-donation-system.php:461
+msgid "Donation payment completed"
+msgstr "Pago de donación completado"
+
+#: includes/class-donation-system.php:463
+msgid "Donation payment failed"
+msgstr "Pago de donación fallido"
+
+#: includes/class-donation-system.php:490
+msgid "Payment confirmed successfully"
+msgstr "Pago confirmado exitosamente"
+
+#: includes/class-donation-system.php:506
+#: includes/class-donation-system.php:657
+msgid "Stripe gateway not available"
+msgstr "Pasarela de Stripe no disponible"
+
+#: includes/class-donation-system.php:520
+msgid "Stripe API key not configured"
+msgstr "Clave API de Stripe no configurada"
+
+#: includes/class-donation-system.php:530
+#: includes/class-donation-system.php:679
+msgid "Payment method required"
+msgstr "Método de pago requerido"
+
+#: includes/class-donation-system.php:545
+msgid "Recurring Donation - %s"
+msgstr "Donación Recurrente - %s"
+
+#: includes/class-donation-system.php:573
+msgid "Subscription created successfully!"
+msgstr "¡Suscripción creada exitosamente!"
+
+#: includes/class-donation-system.php:607
+msgid "One-time"
+msgstr "Única vez"
+
+#: includes/class-donation-system.php:608
+msgid "Monthly"
+msgstr "Mensual"
+
+#: includes/class-donation-system.php:609
+msgid "Quarterly"
+msgstr "Trimestral"
+
+#: includes/class-donation-system.php:610
+msgid "Biannual"
+msgstr "Semestral"
+
+#: includes/class-donation-system.php:611
+msgid "Annual"
+msgstr "Anual"
+
+#: includes/class-donation-system.php:646
+msgid "Payment method processing..."
+msgstr "Procesando método de pago..."
+
+#: includes/class-donation-system.php:671
+msgid "Stripe not configured"
+msgstr "Stripe no configurado"
+
+#: includes/class-donation-system.php:688
+msgid "Donation #%d - %s"
+msgstr "Donación #%d - %s"
+
+#: templates/page-donation.php
+msgid "Make a Donation"
+msgstr "Hacer una Donación"
+
+#: templates/page-donation.php
+msgid "Your donation helps us continue our mission"
+msgstr "Tu donación nos ayuda a continuar nuestra misión"
+
+#: templates/page-donation.php
+msgid "Select Amount"
+msgstr "Selecciona la Cantidad"
+
+#: templates/page-donation.php
+msgid "Custom Amount"
+msgstr "Cantidad Personalizada"
+
+#: templates/page-donation.php
+msgid "Donation Frequency"
+msgstr "Frecuencia de Donación"
+
+#: templates/page-donation.php
+msgid "Payment Method"
+msgstr "Método de Pago"
+
+#: templates/page-donation.php
+msgid "Credit/Debit Card"
+msgstr "Tarjeta de Crédito/Débito"
+
+#: templates/page-donation.php
+msgid "Bank Transfer (SEPA)"
+msgstr "Transferencia Bancaria (SEPA)"
+
+#: templates/page-donation.php
+msgid "Your Information"
+msgstr "Tu Información"
+
+#: templates/page-donation.php
+msgid "First Name"
+msgstr "Nombre"
+
+#: templates/page-donation.php
+msgid "Last Name"
+msgstr "Apellidos"
+
+#: templates/page-donation.php
+msgid "Email Address"
+msgstr "Dirección de Email"
+
+#: templates/page-donation.php
+msgid "Phone Number"
+msgstr "Número de Teléfono"
+
+#: templates/page-donation.php
+msgid "Card Information"
+msgstr "Información de la Tarjeta"
+
+#: templates/page-donation.php
+msgid "Donate Now"
+msgstr "Donar Ahora"
+
+#: templates/page-donation.php
+msgid "Thank you for your donation!"
+msgstr "¡Gracias por tu donación!"
+
+#: templates/page-donation.php
+msgid "Your donation has been processed successfully."
+msgstr "Tu donación ha sido procesada exitosamente."
+
+#: templates/page-donation.php
+msgid "Recurring donations require Credit/Debit Card payment."
+msgstr ""
+"Las donaciones recurrentes requieren pago con Tarjeta de Crédito/Débito."
+
+#: includes/class-donation-admin.php
+msgid "Donation System"
+msgstr "Sistema de Donaciones"
+
+#: includes/class-donation-admin.php
+msgid "Settings"
+msgstr "Configuración"
+
+#: includes/class-donation-admin.php
+msgid "Donations"
+msgstr "Donaciones"
+
+#: includes/class-donation-admin.php
+msgid "All Donations"
+msgstr "Todas las Donaciones"
+
+#: includes/class-donation-admin.php
+msgid "Donation Details"
+msgstr "Detalles de la Donación"
+
+#: includes/class-donation-admin.php
+msgid "Donor Information"
+msgstr "Información del Donante"
+
+#: includes/class-donation-admin.php
+msgid "Payment Information"
+msgstr "Información de Pago"
+
+#: includes/class-donation-admin.php
+msgid "Status"
+msgstr "Estado"
+
+#: includes/class-donation-admin.php
+msgid "Amount"
+msgstr "Cantidad"
+
+#: includes/class-donation-admin.php
+msgid "Date"
+msgstr "Fecha"
+
+#: includes/class-donation-admin.php
+msgid "General Settings"
+msgstr "Configuración General"
+
+#: includes/class-donation-admin.php
+msgid "Test Mode"
+msgstr "Modo de Prueba"
+
+#: includes/class-donation-admin.php
+msgid "Enable test mode for development"
+msgstr "Activar modo de prueba para desarrollo"
+
+#: includes/class-donation-admin.php
+msgid "Bank Account Details"
+msgstr "Detalles de Cuenta Bancaria"
+
+#: includes/class-donation-admin.php templates/page-donation.php
+msgid "Account Holder"
+msgstr "Titular de la Cuenta"
+
+#: includes/class-donation-admin.php
+msgid "IBAN"
+msgstr "IBAN"
+
+#: includes/class-donation-admin.php
+msgid "BIC/SWIFT"
+msgstr "BIC/SWIFT"
+
+#: includes/class-donation-admin.php
+msgid "Bank Name"
+msgstr "Nombre del Banco"
+
+#: includes/class-donation-admin.php
+msgid "Save Changes"
+msgstr "Guardar Cambios"
+
+#: includes/class-donation-emails.php
+msgid "Thank you for your donation"
+msgstr "Gracias por tu donación"
+
+#: includes/class-donation-emails.php
+msgid "Your donation has been received"
+msgstr "Tu donación ha sido recibida"
+
+#: includes/class-donation-emails.php
+msgid "Donation Receipt"
+msgstr "Recibo de Donación"
+
+#: includes/class-donation-emails.php
+msgid "New Donation Received"
+msgstr "Nueva Donación Recibida"
+
+#: includes/class-donation-emails.php
+msgid "A new donation has been received on your website"
+msgstr "Se ha recibido una nueva donación en tu sitio web"
+
+#: templates/page-donation.php
+msgid ""
+"Your payment has been processed successfully. You will receive a "
+"confirmation email shortly."
+msgstr ""
+"Tu pago ha sido procesado correctamente. Recibirás un correo de confirmación "
+"en breve."
+
+#: templates/page-donation.php
+msgid "Test Mode: Order is pending automatic confirmation."
+msgstr "Modo Test: La orden está pendiente de confirmación automática."
+
+#: templates/page-donation.php
+msgid "Complete Order Manually"
+msgstr "Completar Orden Manualmente"
+
+#: templates/page-donation.php
+msgid "Disable Test Mode in Settings when publishing to production"
+msgstr "Desactiva el Modo Test en Settings cuando publiques en producción"
+
+#: templates/page-donation.php
+msgid "Order number: #%s"
+msgstr "Número de orden: #%s"
+
+#: templates/page-donation.php
+msgid "Completing..."
+msgstr "Completando..."
+
+#: templates/page-donation.php
+msgid "Order Completed!"
+msgstr "¡Orden Completada!"
+
+#: templates/page-donation.php
+msgid "Retry"
+msgstr "Reintentar"
+
+#: templates/page-donation.php
+msgid "Error completing order"
+msgstr "Error al completar la orden"
+
+#: templates/page-donation.php
+msgid "Other amount"
+msgstr "Otra"
+
+#: templates/page-donation.php
+msgid "ONE-TIME"
+msgstr "PUNTUAL"
+
+#: templates/page-donation.php
+msgid "MONTHLY"
+msgstr "MENSUAL"
+
+#: templates/page-donation.php
+msgid "QUARTERLY"
+msgstr "TRIMESTRAL"
+
+#: templates/page-donation.php
+msgid "BIANNUAL"
+msgstr "SEMESTRAL"
+
+#: templates/page-donation.php
+msgid "ANNUAL"
+msgstr "ANUAL"
+
+#: templates/page-donation.php
+msgid "Bank Transfer"
+msgstr "Transferencia Bancaria"
+
+#: templates/page-donation.php
+msgid ""
+"By clicking \"Donate Now\" <strong>you will receive a confirmation email "
+"with your order number</strong>. You can then make the transfer with our "
+"account details:"
+msgstr ""
+"Al hacer clic en \"Donar Ahora\" <strong>recibirás un email de confirmación "
+"con tu número de orden</strong>. Luego podrás realizar la transferencia con "
+"estos datos de nuestra cuenta:"
+
+#: templates/page-donation.php
+msgid "Account Holder:"
+msgstr "Titular:"
+
+#: templates/page-donation.php
+msgid "Bank:"
+msgstr "Banco:"
+
+#: templates/page-donation.php
+msgid "Account Number:"
+msgstr "Número de cuenta:"
+
+#: templates/page-donation.php
+msgid "Pay with Bizum"
+msgstr "Pago con Bizum"
+
+#: templates/page-donation.php
+msgid ""
+"By clicking \"Donate Now\", you will be redirected to the secure Bizum "
+"platform to complete your payment."
+msgstr ""
+"Al hacer clic en \"Donar Ahora\", serás redirigido a la plataforma segura de "
+"Bizum para completar tu pago."
+
+#: templates/page-donation.php includes/class-donation-admin.php
+msgid "Note:"
+msgstr "Nota:"
+
+#: templates/page-donation.php
+msgid ""
+"You will need to have the Bizum app installed on your mobile to complete the "
+"transaction."
+msgstr ""
+"Necesitarás tener la app de Bizum instalada en tu móvil para completar la "
+"transacción."
+
+#: templates/page-donation.php
+msgid ""
+"By clicking \"Donate Now\", you will be redirected to the secure Redsys "
+"payment gateway to complete your transaction."
+msgstr ""
+"Al hacer clic en \"Donar Ahora\", serás redirigido a la pasarela de pago "
+"segura de Redsys para completar tu transacción."
+
+#: templates/page-donation.php
+msgid "Security:"
+msgstr "Seguridad:"
+
+#: templates/page-donation.php
+msgid "All transactions are protected by the Redsys banking security system."
+msgstr ""
+"Todas las transacciones están protegidas por el sistema de seguridad "
+"bancaria de Redsys."
+
+#: templates/page-donation.php
+msgid ""
+"<strong>%s</strong> will process your personal data to manage and process "
+"your request and send you information - including by electronic means - "
+"about activities, campaigns and similar initiatives. In \"Privacy Policy\" "
+"you can learn how to exercise your rights of access, rectification, "
+"deletion, limitation, portability and opposition."
+msgstr ""
+"<strong>%s</strong> tratará tus datos personales con el fin de gestionar y "
+"tramitar tu solicitud y enviarte información - incluida por medios "
+"electrónicos - sobre actividades, campañas e iniciativas similares. En "
+"\"Políticas de Privacidad\" se indica como puedes ejercer tus derechos de "
+"acceso, rectificación, supresión, limitación, portabilidad y oposición."
+
+#: templates/page-donation.php
+msgid "HOW MUCH WOULD YOU LIKE TO CONTRIBUTE?"
+msgstr "¿CUÁNTO QUIERES APORTAR?"
+
+#: templates/page-donation.php
+msgid "Select the amount and frequency of your donation."
+msgstr "Selecciona la cantidad y periodicidad de tu donación."
+
+#: templates/page-donation.php
+msgid "Personal Information"
+msgstr "Datos personales"
+
+#: templates/page-donation.php
+msgid "ID/Tax Number - Official identification document"
+msgstr "NIF/NIE - Documento de identificación oficial"
+
+#: templates/page-donation.php
+msgid "Contact Phone"
+msgstr "Teléfono de contacto"
+
+#: templates/page-donation.php
+msgid "I want to deduct my contribution on my tax return"
+msgstr "Quiero desgravar mi aportación en la declaración de la renta"
+
+#: templates/page-donation.php
+msgid "To deduct your donation we need your complete tax address"
+msgstr "Para poder desgravar necesitamos tu dirección fiscal completa"
+
+#: templates/page-donation.php
+msgid ""
+"I have read, understand and accept the <a href=\"/politica-de-privacidad/\" "
+"target=\"_blank\">privacy policy</a>"
+msgstr ""
+"He leído, entiendo y acepto la <a href=\"/politica-de-privacidad/\" "
+"target=\"_blank\">política de privacidad</a>"
+
+#: templates/page-donation.php
+msgid ""
+"Check this box if you want to receive communications related to <strong>%s</"
+"strong>"
+msgstr ""
+"Marca esta casilla si quieres recibir comunicaciones relacionadas con "
+"<strong>%s</strong>"
+
+#: templates/page-donation.php
+msgid "State/Province"
+msgstr "Provincia"
+
+#: templates/page-donation.php
+msgid "DONATE NOW"
+msgstr "DONAR AHORA"
+
+#: includes/class-donation-system.php
+msgid "Donate"
+msgstr "Donar"
+
+#: templates/page-donation.php
+msgid "Address"
+msgstr "Dirección"
+
+#: templates/page-donation.php
+msgid "Postal Code"
+msgstr "Código Postal"
+
+#: templates/page-donation.php
+msgid "City"
+msgstr "Población"
+
+#: templates/page-donation.php
+msgid "Country"
+msgstr "País"
+
+#: templates/page-donation.php
+msgid "Spain"
+msgstr "España"
+
+#: includes/class-donation-admin.php
+msgid "Form Background"
+msgstr "Fondo del formulario"
+
+#: includes/class-donation-admin.php
+msgid "Optional background image for the donation form container."
+msgstr ""
+"Imagen de fondo opcional para el contenedor del formulario de donación."
+
+#: includes/class-donation-admin.php
+msgid "Background Image"
+msgstr "Imagen de fondo"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Upload a background image for the donation form container (optional). "
+"Recommended: PNG with transparency. Leave empty for no background."
+msgstr ""
+"Sube una imagen de fondo para el contenedor del formulario de donación "
+"(opcional). Recomendado: PNG con transparencia. Déjalo vacío para no usar "
+"fondo."
+
+#: includes/class-donation-admin.php
+msgid "Upload Form Background Image"
+msgstr "Subir imagen de fondo del formulario"
+
+#: includes/class-donation-admin.php
+msgid "Privacy & Legal"
+msgstr "Privacidad y legal"
+
+#: includes/class-donation-admin.php
+msgid "Configure the privacy notice text and policy page link."
+msgstr ""
+"Configura el texto del aviso de privacidad y el enlace a la página de "
+"política."
+
+#: includes/class-donation-admin.php
+msgid "Privacy Notice Text"
+msgstr "Texto del aviso de privacidad"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Privacy notice displayed above the checkbox. You can use HTML tags like "
+"&lt;strong&gt;, &lt;em&gt;, &lt;a&gt;. Use placeholder {privacy_link} where "
+"you want the privacy policy link to appear. Leave empty to use default text."
+msgstr ""
+"Aviso de privacidad mostrado encima del checkbox. Puedes usar etiquetas HTML "
+"como &lt;strong&gt;, &lt;em&gt;, &lt;a&gt;. Usa el marcador {privacy_link} "
+"donde quieras que aparezca el enlace a la política de privacidad. Déjalo "
+"vacío para usar el texto por defecto."
+
+#: includes/class-donation-admin.php
+msgid "Privacy Policy Page"
+msgstr "Página de política de privacidad"
+
+#: includes/class-donation-admin.php
+msgid "-- Select a page --"
+msgstr "-- Selecciona una página --"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Select the WordPress page that contains your Privacy Policy. This will be "
+"linked in the privacy notice."
+msgstr ""
+"Selecciona la página de WordPress que contiene tu Política de Privacidad. Se "
+"enlazará en el aviso de privacidad."
+
+#: includes/class-donation-admin.php
+msgid "Link Behavior"
+msgstr "Comportamiento del enlace"
+
+#: includes/class-donation-admin.php
+msgid "Open privacy policy in a new tab"
+msgstr "Abrir política de privacidad en nueva pestaña"
+
+#: includes/class-donation-admin.php
+msgid ""
+"When enabled, the privacy policy link will open in a new browser tab/window."
+msgstr ""
+"Cuando está activado, el enlace a la política de privacidad se abrirá en una "
+"nueva pestaña/ventana del navegador."
+
+#: templates/page-donation.php
+msgid "I have read, understand and accept the %s"
+msgstr "He leído, entiendo y acepto %s"
+
+#: templates/page-donation.php
+msgid "I have read, understand and accept the privacy policy"
+msgstr "He leído, entiendo y acepto la política de privacidad"
+
+#: templates/page-donation.php
+msgid "Privacy Policy"
+msgstr "Políticas de Privacidad"
+
+# ============================================================
+# EMAIL TRANSLATIONS - SEPA Manual Subscription
+# ============================================================
+#: includes/class-donation-emails.php
+msgid "✓ Recurring Donation Subscription Created"
+msgstr "✓ Suscripción de Donación Recurrente Creada"
+
+#: includes/class-donation-emails.php
+msgid "Subscription Created Successfully!"
+msgstr "¡Suscripción Creada Exitosamente!"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Thank you for setting up a recurring donation via SEPA Direct Debit! Your "
+"subscription has been created successfully and charges will begin according "
+"to your selected frequency."
+msgstr ""
+"¡Gracias por configurar una donación recurrente mediante Domiciliación "
+"Bancaria SEPA! Tu suscripción ha sido creada exitosamente y los cargos "
+"comenzarán según la frecuencia seleccionada."
+
+#: includes/class-donation-emails.php
+msgid "Subscription Details"
+msgstr "Detalles de la Suscripción"
+
+#: includes/class-donation-emails.php
+msgid "Amount per charge:"
+msgstr "Importe por cargo:"
+
+#: includes/class-donation-emails.php
+msgid "Billing Frequency:"
+msgstr "Frecuencia de cobro:"
+
+#: includes/class-donation-emails.php includes/class-donation-admin.php
+#, fuzzy
+msgid "Payment Method:"
+msgstr ""
+"#-#-#-#-#  simple-donation-system-es_ES.po (Simple Donation System 2.0.1)  #-"
+"#-#-#-#\n"
+"Método de pago:\n"
+"#-#-#-#-#  simple-donation-system-es_ES.po (Simple Donation System 2.0.1)  #-"
+"#-#-#-#\n"
+"Método de Pago:"
+
+#: includes/class-donation-emails.php
+msgid "Domiciliación Bancaria (SEPA)"
+msgstr "Domiciliación Bancaria (SEPA)"
+
+#: includes/class-donation-emails.php
+msgid "IBAN:"
+msgstr "IBAN:"
+
+#: includes/class-donation-emails.php
+msgid "Subscription Start Date:"
+msgstr "Fecha de inicio de la suscripción:"
+
+#: includes/class-donation-emails.php
+msgid "Recurring Charges"
+msgstr "Cargos Recurrentes"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Your account will be charged <strong>%s</strong> on a <strong>%s</strong> "
+"basis. You will receive a confirmation email each time a charge is processed."
+msgstr ""
+"A tu cuenta se le cobrará <strong>%s</strong> de forma <strong>%s</strong>. "
+"Recibirás un email de confirmación cada vez que se procese un cargo."
+
+#: includes/class-donation-emails.php
+msgid ""
+"Our team will process the charges manually and notify you via email after "
+"each successful transaction."
+msgstr ""
+"Nuestro equipo procesará los cargos manualmente y te notificará por email "
+"después de cada transacción exitosa."
+
+#: includes/class-donation-emails.php
+msgid "Next Steps:"
+msgstr "Próximos pasos:"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Your first charge will be processed shortly. You will receive a separate "
+"confirmation email once the payment has been completed."
+msgstr ""
+"Tu primer cargo se procesará en breve. Recibirás un email de confirmación "
+"separado una vez que se haya completado el pago."
+
+#: includes/class-donation-emails.php
+msgid ""
+"Your continued support makes a real difference. Thank you for being part of "
+"our community!"
+msgstr ""
+"Tu apoyo continuo marca una verdadera diferencia. ¡Gracias por ser parte de "
+"nuestra comunidad!"
+
+# ============================================================
+# EMAIL TRANSLATIONS - SEPA Payment Confirmation
+# ============================================================
+#: includes/class-donation-emails.php
+msgid "💰 Donation Charged - Subscription #%s"
+msgstr "💰 Donación Cobrada - Suscripción #%s"
+
+#: includes/class-donation-emails.php
+msgid "Charge Processed"
+msgstr "Cargo Procesado"
+
+#: includes/class-donation-emails.php
+msgid "Subscription #%s"
+msgstr "Suscripción #%s"
+
+#: includes/class-donation-emails.php
+msgid "Hi %s,"
+msgstr "Hola %s,"
+
+#: includes/class-donation-emails.php
+msgid ""
+"We have successfully charged <strong>%s</strong> to your account "
+"corresponding to your recurring donation subscription <strong>#%s</strong>."
+msgstr ""
+"Hemos cobrado exitosamente <strong>%s</strong> a tu cuenta correspondiente a "
+"tu suscripción de donación recurrente <strong>#%s</strong>."
+
+#: includes/class-donation-emails.php
+msgid "Transaction Summary"
+msgstr "Resumen de la Transacción"
+
+#: includes/class-donation-emails.php
+msgid "Amount Charged:"
+msgstr "Importe cobrado:"
+
+#: includes/class-donation-emails.php
+msgid "Date:"
+msgstr "Fecha:"
+
+#: includes/class-donation-emails.php
+msgid "SEPA Direct Debit"
+msgstr "Domiciliación Bancaria SEPA"
+
+#: includes/class-donation-emails.php includes/class-donation-admin.php
+msgid "Frequency:"
+msgstr "Frecuencia:"
+
+#: includes/class-donation-emails.php
+msgid "Next Charge:"
+msgstr "Próximo cargo:"
+
+#: includes/class-donation-emails.php
+msgid "Subscription Reference:"
+msgstr "Referencia de suscripción:"
+
+#: includes/class-donation-emails.php
+msgid ""
+"This charge is part of your recurring donation agreement. This email serves "
+"as your official receipt."
+msgstr ""
+"Este cargo es parte de tu acuerdo de donación recurrente. Este email sirve "
+"como tu recibo oficial."
+
+#: includes/class-donation-emails.php
+msgid "Thank you for your continued support!"
+msgstr "¡Gracias por tu apoyo continuo!"
+
+# ============================================================
+# EMAIL TRANSLATIONS - Stripe One-Time Receipt
+# ============================================================
+#: includes/class-donation-emails.php
+msgid "✓ Payment Confirmed - Donation #%s"
+msgstr "✓ Pago Confirmado - Donación #%s"
+
+#: includes/class-donation-emails.php
+msgid "Payment Successful!"
+msgstr "¡Pago Exitoso!"
+
+#: includes/class-donation-emails.php
+msgid "Order #%s"
+msgstr "Pedido #%s"
+
+#: includes/class-donation-emails.php
+msgid "Dear %s,"
+msgstr "Estimado/a %s,"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Thank you for your generous donation! Your payment has been processed "
+"successfully through Stripe. We have received your contribution and it will "
+"make a real difference."
+msgstr ""
+"¡Gracias por tu generosa donación! Tu pago ha sido procesado correctamente a "
+"través de Stripe. Hemos recibido tu aportación y marcará una verdadera "
+"diferencia."
+
+#: includes/class-donation-emails.php
+msgid "Payment Details"
+msgstr "Detalles del Pago"
+
+#: includes/class-donation-emails.php includes/class-donation-admin.php
+msgid "Amount:"
+msgstr "Importe:"
+
+#: includes/class-donation-emails.php
+msgid "Credit/Debit Card (Stripe)"
+msgstr "Tarjeta de Crédito/Débito (Stripe)"
+
+#: includes/class-donation-emails.php
+msgid "Transaction Date:"
+msgstr "Fecha de transacción:"
+
+#: includes/class-donation-emails.php includes/class-donation-admin.php
+#, fuzzy
+msgid "Tax Deduction:"
+msgstr ""
+"#-#-#-#-#  simple-donation-system-es_ES.po (Simple Donation System 2.0.1)  #-"
+"#-#-#-#\n"
+"Desgravación fiscal:\n"
+"#-#-#-#-#  simple-donation-system-es_ES.po (Simple Donation System 2.0.1)  #-"
+"#-#-#-#\n"
+"Desgravación:"
+
+#: includes/class-donation-emails.php includes/class-donation-admin.php
+msgid "Requested"
+msgstr "Solicitada"
+
+#: includes/class-donation-emails.php
+msgid "Confirmed:"
+msgstr "Confirmado:"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Your payment has been processed and your donation is now active. You can use "
+"this email as your receipt for tax purposes."
+msgstr ""
+"Tu pago ha sido procesado y tu donación ya está activa. Puedes usar este "
+"email como recibo para fines fiscales."
+
+#: includes/class-donation-emails.php
+msgid ""
+"Your support makes a real difference. Thank you for being part of our "
+"community!"
+msgstr ""
+"Tu apoyo marca una verdadera diferencia. ¡Gracias por ser parte de nuestra "
+"comunidad!"
+
+# ============================================================
+# EMAIL TRANSLATIONS - BACS Bank Transfer Instructions
+# ============================================================
+#: includes/class-donation-emails.php
+msgid "✓ Donation #%s Registered - Bank Transfer Instructions"
+msgstr "✓ Donación #%s Registrada - Instrucciones de Transferencia"
+
+#: includes/class-donation-emails.php
+msgid "Donation Registered!"
+msgstr "¡Donación Registrada!"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Thank you for your generous intention to donate! Your donation has been "
+"registered in our system. To complete the process, please make a bank "
+"transfer using the details below."
+msgstr ""
+"¡Gracias por tu generosa intención de donar! Tu donación ha sido registrada "
+"en nuestro sistema. Para completar el proceso, por favor realiza una "
+"transferencia bancaria con los datos indicados a continuación."
+
+#: includes/class-donation-emails.php
+msgid "Important:"
+msgstr "Importante:"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Please include <strong>Order #%s</strong> in the transfer reference/concept "
+"so we can identify your payment."
+msgstr ""
+"Por favor incluye <strong>Pedido #%s</strong> en el concepto/referencia de "
+"la transferencia para que podamos identificar tu pago."
+
+#: includes/class-donation-emails.php
+msgid "Transfer Details"
+msgstr "Detalles de la Transferencia"
+
+#: includes/class-donation-emails.php
+msgid "Amount to transfer:"
+msgstr "Importe a transferir:"
+
+#: includes/class-donation-emails.php
+msgid "Concept/Reference:"
+msgstr "Concepto/Referencia:"
+
+#: includes/class-donation-emails.php
+msgid "Log in to your online banking or go to your bank branch"
+msgstr "Accede a tu banca online o acude a tu sucursal bancaria"
+
+#: includes/class-donation-emails.php
+msgid "Make a transfer to the IBAN provided above (<strong>%s</strong>)"
+msgstr ""
+"Realiza una transferencia al IBAN indicado arriba (<strong>%s</strong>)"
+
+#: includes/class-donation-emails.php
+msgid "Use <strong>Order #%s</strong> as the concept/reference"
+msgstr "Usa <strong>Pedido #%s</strong> como concepto/referencia"
+
+#: includes/class-donation-emails.php
+msgid "Complete the transfer within the next 7 days"
+msgstr "Completa la transferencia en los próximos 7 días"
+
+#: includes/class-donation-emails.php
+msgid "We will send you a confirmation email once we receive your payment"
+msgstr "Te enviaremos un email de confirmación cuando recibamos tu pago"
+
+# ============================================================
+# EMAIL TRANSLATIONS - Stripe Subscription Created
+# ============================================================
+#: includes/class-donation-emails.php
+msgid "Recurring Donation via Stripe"
+msgstr "Donación Recurrente vía Stripe"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Thank you for setting up a recurring donation! Your subscription has been "
+"created successfully and your card will be charged automatically according "
+"to your selected frequency."
+msgstr ""
+"¡Gracias por configurar una donación recurrente! Tu suscripción ha sido "
+"creada exitosamente y se realizará el cargo a tu tarjeta automáticamente "
+"según la frecuencia seleccionada."
+
+#: includes/class-donation-emails.php
+msgid "Automatic Charges"
+msgstr "Cargos Automáticos"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Your card will be charged <strong>%s</strong> automatically on a <strong>%s</"
+"strong> basis. You will receive a confirmation email each time a charge is "
+"processed."
+msgstr ""
+"Se realizará un cargo a tu tarjeta de <strong>%s</strong> automáticamente de "
+"forma <strong>%s</strong>. Recibirás un email de confirmación cada vez que "
+"se procese un cargo."
+
+# ============================================================
+# EMAIL TRANSLATIONS - Common Footer
+# ============================================================
+#: includes/class-donation-emails.php
+msgid ""
+"This email was sent from %s. If you have any questions, please contact us."
+msgstr ""
+"Este email fue enviado desde %s. Si tienes alguna pregunta, por favor "
+"contáctanos."
+
+#: includes/class-donation-emails.php
+msgid "Want to make another donation? <a href=\"%s\">Click here</a>"
+msgstr "¿Quieres hacer otra donación? <a href=\"%s\">Haz clic aquí</a>"
+
+#: includes/class-donation-system.php
+msgid "Stripe subscription created: %s. First payment completed."
+msgstr "Suscripción Stripe creada: %s. Primer pago completado."
+
+#: includes/class-subscription-admin.php
+msgid "Amount/Charge"
+msgstr "Importe/Cargo"
+
+#: includes/class-subscription-admin.php
+msgid "Total Received"
+msgstr "Total Recibido"
+
+# ============================================================
+# EMAIL TRANSLATIONS - Stripe Subscription with First Payment
+# ============================================================
+#: includes/class-donation-emails.php
+msgid "✓ Subscription Created & First Payment Completed"
+msgstr "✓ Suscripción Creada y Primer Pago Realizado"
+
+#: includes/class-donation-emails.php
+msgid "Subscription Active!"
+msgstr "¡Suscripción Activa!"
+
+#: includes/class-donation-emails.php
+msgid "First payment processed successfully"
+msgstr "Primer pago procesado correctamente"
+
+#: includes/class-donation-emails.php
+msgid ""
+"Thank you for setting up a recurring donation! Your subscription has been "
+"created and your first payment has been charged successfully."
+msgstr ""
+"¡Gracias por configurar una donación recurrente! Tu suscripción ha sido "
+"creada y tu primer pago ha sido cobrado correctamente."
+
+#: includes/class-donation-emails.php
+msgid "First Payment Completed"
+msgstr "Primer Pago Realizado"
+
+#: includes/class-donation-emails.php
+msgid "Amount charged:"
+msgstr "Importe cobrado:"
+
+#: includes/class-donation-emails.php
+msgid "Future Charges"
+msgstr "Próximos Cargos"
+
+#: includes/class-donation-emails.php
+msgid ""
+"This email serves as your receipt for the first payment. You can use it for "
+"tax purposes if applicable."
+msgstr ""
+"Este email sirve como recibo de tu primer pago. Puedes usarlo para fines "
+"fiscales si corresponde."
+
+# ============================================================
+# NEW EMAIL HANDLERS - BACSEmailHandler.php
+# ============================================================
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Donation #%s Registered - Bank Transfer Instructions"
+msgstr "Donación #%s Registrada - Instrucciones de Transferencia Bancaria"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Donation Registered"
+msgstr "Donación Registrada"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Reference: #%s"
+msgstr "Referencia: #%s"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid ""
+"Thank you for your generous intention to donate. To complete the process, "
+"please make a bank transfer using the details below."
+msgstr ""
+"Gracias por tu generosa intención de donar. Para completar el proceso, por "
+"favor realiza una transferencia bancaria con los datos indicados a "
+"continuación."
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid ""
+"Please include %s in the transfer reference so we can identify your donation."
+msgstr ""
+"Por favor incluye %s en la referencia de la transferencia para que podamos "
+"identificar tu donación."
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "What happens next?"
+msgstr "¿Qué pasa ahora?"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid ""
+"Once we receive and verify your transfer, you will receive a confirmation "
+"email. This usually takes 1-3 business days."
+msgstr ""
+"Una vez recibamos y verifiquemos tu transferencia, recibirás un email de "
+"confirmación. Esto suele tardar entre 1 y 3 días laborables."
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Donation #%s Completed - Thank You!"
+msgstr "Donación #%s Completada - ¡Gracias!"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Thank You for Your Donation!"
+msgstr "¡Gracias por tu Donación!"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Donation #%s"
+msgstr "Donación #%s"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid ""
+"We have received your bank transfer. Your donation has been successfully "
+"processed."
+msgstr ""
+"Hemos recibido tu transferencia bancaria. Tu donación ha sido procesada "
+"correctamente."
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Payment Confirmed"
+msgstr "Pago Confirmado"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Amount Received:"
+msgstr "Importe Recibido:"
+
+#: includes/emails/handlers/BACSEmailHandler.php
+msgid "Your generosity makes a real difference. Thank you for your support!"
+msgstr "Tu generosidad marca una verdadera diferencia. ¡Gracias por tu apoyo!"
+
+# ============================================================
+# NEW EMAIL HANDLERS - StripeEmailHandler.php
+# ============================================================
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Donation #%s Confirmed - Thank You!"
+msgstr "Donación #%s Confirmada - ¡Gracias!"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid ""
+"Thank you for your generous donation. Your payment has been processed "
+"successfully."
+msgstr ""
+"Gracias por tu generosa donación. Tu pago ha sido procesado correctamente."
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Your support makes a real difference. Thank you!"
+msgstr "Tu apoyo marca una verdadera diferencia. ¡Gracias!"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Recurring Donation Subscription Created"
+msgstr "Suscripción de Donación Recurrente Creada"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Subscription Created"
+msgstr "Suscripción Creada"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Subscription ID: %s"
+msgstr "ID de Suscripción: %s"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid ""
+"Thank you for setting up a recurring donation. Your subscription has been "
+"created successfully."
+msgstr ""
+"Gracias por configurar una donación recurrente. Tu suscripción ha sido "
+"creada correctamente."
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid ""
+"You will be charged %s on a %s basis. You will receive a confirmation email "
+"each time a payment is processed."
+msgstr ""
+"Se te cobrará %s de forma %s. Recibirás un email de confirmación cada vez "
+"que se procese un pago."
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "First Payment Processed - Order #%s"
+msgstr "Primer Pago Procesado - Pedido #%s"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "First Payment Processed"
+msgstr "Primer Pago Procesado"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Your first recurring donation payment has been charged successfully."
+msgstr "Tu primer pago de donación recurrente ha sido cobrado correctamente."
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Next charge:"
+msgstr "Próximo cargo:"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Recurring Donation Charged - Subscription #%s"
+msgstr "Donación Recurrente Cobrada - Suscripción #%s"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Payment Processed"
+msgstr "Pago Procesado"
+
+#: includes/emails/handlers/StripeEmailHandler.php
+msgid "Your recurring donation has been charged successfully."
+msgstr "Tu donación recurrente ha sido cobrada correctamente."
+
+# ============================================================
+# NEW EMAIL HANDLERS - SEPAEmailHandler.php
+# ============================================================
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid ""
+"Thank you for setting up a recurring donation via SEPA Direct Debit. Your "
+"subscription has been created successfully."
+msgstr ""
+"Gracias por configurar una donación recurrente mediante Domiciliación "
+"Bancaria SEPA. Tu suscripción ha sido creada correctamente."
+
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid "How it works"
+msgstr "Cómo funciona"
+
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid ""
+"You will be charged %s on a %s basis. You will receive a confirmation email "
+"each time a charge is processed."
+msgstr ""
+"Se te cobrará %s de forma %s. Recibirás un email de confirmación cada vez "
+"que se procese un cargo."
+
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid "SEPA Direct Debit Mandate"
+msgstr "Mandato de Domiciliación Bancaria SEPA"
+
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid ""
+"By providing your IBAN and confirming this payment, you authorize us and our "
+"payment service provider to send instructions to your bank to debit your "
+"account. You are entitled to a refund from your bank under the terms and "
+"conditions of your agreement with your bank. A refund must be claimed within "
+"8 weeks starting from the date on which your account was debited."
+msgstr ""
+"Al proporcionar tu IBAN y confirmar este pago, nos autorizas a nosotros y a "
+"nuestro proveedor de servicios de pago a enviar instrucciones a tu banco "
+"para realizar cargos en tu cuenta. Tienes derecho a un reembolso por parte "
+"de tu banco según los términos y condiciones de tu acuerdo con tu banco. El "
+"reembolso debe solicitarse en un plazo de 8 semanas a partir de la fecha en "
+"que se realizó el cargo en tu cuenta."
+
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid "Your continued support makes a real difference!"
+msgstr "¡Tu apoyo continuo marca una verdadera diferencia!"
+
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid "Donation Charged - Subscription #%s"
+msgstr "Donación Cobrada - Suscripción #%s"
+
+#: includes/emails/handlers/SEPAEmailHandler.php
+msgid ""
+"We have successfully processed a charge for your recurring donation "
+"subscription."
+msgstr ""
+"Hemos procesado correctamente un cargo de tu suscripción de donación "
+"recurrente."
+
+# ============================================================
+# NEW EMAIL HANDLERS - BaseEmailHandler.php
+# ============================================================
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid "Tax Deduction Certificate"
+msgstr "Certificado de Desgravación Fiscal"
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid ""
+"You requested a tax deduction certificate. We will send you the official "
+"certificate at the end of the fiscal year to the email address provided."
+msgstr ""
+"Has solicitado un certificado de desgravación fiscal. Te enviaremos el "
+"certificado oficial al final del año fiscal a la dirección de email "
+"proporcionada."
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid "Subscription Information"
+msgstr "Información de la Suscripción"
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid ""
+"This is a recurring donation. You will be charged automatically according to "
+"the frequency you selected."
+msgstr ""
+"Esta es una donación recurrente. Se te cobrará automáticamente según la "
+"frecuencia que seleccionaste."
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid "To cancel or modify your subscription:"
+msgstr "Para cancelar o modificar tu suscripción:"
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid "Contact us at %s or reply to this email."
+msgstr "Contáctanos en %s o responde a este email."
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid ""
+"SEPA Direct Debit: You have the right to request a refund within 8 weeks "
+"starting from the date on which your account was debited."
+msgstr ""
+"Domiciliación Bancaria SEPA: Tienes derecho a solicitar un reembolso en un "
+"plazo de 8 semanas a partir de la fecha en que se realizó el cargo en tu "
+"cuenta."
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid "This email confirms your donation. Please keep it for your records."
+msgstr ""
+"Este email confirma tu donación. Por favor consérvalo para tus registros."
+
+#: includes/emails/handlers/BaseEmailHandler.php
+msgid "Tax ID: %s"
+msgstr "NIF/CIF: %s"
+
+# ============================================================
+# SUCCESS MESSAGES - Donation Form
+# ============================================================
+#: includes/class-donation-system.php
+msgid "Bank transfer instructions sent to your email"
+msgstr ""
+"Te hemos enviado las instrucciones de transferencia bancaria a tu email"
+
+#: includes/class-donation-system.php
+msgid "Payment completed successfully"
+msgstr "Pago completado correctamente"
+
+#: includes/class-donation-system.php
+msgid "Processing payment..."
+msgstr "Procesando pago..."
+
+#: includes/class-donation-system.php
+msgid "SEPA Direct Debit mandate created. Processing..."
+msgstr "Mandato de domiciliación SEPA creado. Procesando..."
+
+#: includes/class-donation-system.php
+msgid "SEPA payment completed successfully"
+msgstr "Pago SEPA completado correctamente"
+
+#: includes/class-donation-system.php
+msgid "SEPA payment is being processed"
+msgstr "El pago SEPA está siendo procesado"
+
+#: includes/class-donation-system.php
+msgid "Error processing SEPA payment: "
+msgstr "Error al procesar el pago SEPA: "
+
+#: includes/class-donation-system.php
+msgid "SEPA direct debit authorization confirmed"
+msgstr "Autorización de domiciliación SEPA confirmada"
+
+#: includes/class-donation-system.php
+msgid "Redirecting to Redsys..."
+msgstr "Redirigiendo a Redsys..."
+
+#: includes/class-donation-system.php
+msgid "Redirecting to Bizum..."
+msgstr "Redirigiendo a Bizum..."
+
+#: includes/class-donation-system.php
+msgid ""
+"Your SEPA Direct Debit subscription has been created. You will receive an "
+"email with the mandate form to sign."
+msgstr ""
+"Tu suscripción de domiciliación SEPA ha sido creada. Recibirás un email con "
+"el formulario de mandato para firmar."
+
+# ============================================================
+# GETTING STARTED GUIDE
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Getting Started"
+msgstr "Guía de Inicio"
+
+#: includes/class-donation-admin.php
+msgid "Getting Started Guide"
+msgstr "Guía de Inicio Rápido"
+
+#: includes/class-donation-admin.php
+msgid "Initial Configuration"
+msgstr "Configuración Inicial"
+
+#: includes/class-donation-admin.php
+msgid "Go to <strong>Donations → Settings</strong> and configure:"
+msgstr "Ve a <strong>Donaciones → Ajustes</strong> y configura:"
+
+#: includes/class-donation-admin.php
+msgid "<strong>Content tab:</strong> Hero image, introduction text, etc."
+msgstr ""
+"<strong>Pestaña Contenido:</strong> Imagen hero, texto introductorio, etc."
+
+#: includes/class-donation-admin.php
+msgid "<strong>Donation Amounts:</strong> Predefined amounts (e.g., 10,20,50)"
+msgstr "<strong>Cantidades:</strong> Cantidades predefinidas (ej: 10,20,50)"
+
+#: includes/class-donation-admin.php
+msgid ""
+"<strong>Frequencies:</strong> one-time, monthly, quarterly, biannual, annual"
+msgstr ""
+"<strong>Frecuencias:</strong> puntual, mensual, trimestral, semestral, anual"
+
+#: includes/class-donation-admin.php
+msgid "Configure Payment Methods"
+msgstr "Configurar Métodos de Pago"
+
+#: includes/class-donation-admin.php
+msgid "Bank Transfer (BACS)"
+msgstr "Transferencia Bancaria (BACS)"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Go to <strong>WooCommerce → Settings → Payments → Direct bank transfer</"
+"strong>:"
+msgstr ""
+"Ve a <strong>WooCommerce → Ajustes → Pagos → Transferencia bancaria directa</"
+"strong>:"
+
+#: includes/class-donation-admin.php
+msgid "Enable the method"
+msgstr "Activar el método"
+
+#: includes/class-donation-admin.php
+msgid "Add bank details: Account holder, IBAN, BIC/SWIFT, Bank name"
+msgstr "Añadir datos bancarios: Titular, IBAN, BIC/SWIFT, Nombre del banco"
+
+#: includes/class-donation-admin.php
+msgid "Stripe (Credit/Debit Card)"
+msgstr "Stripe (Tarjeta de Crédito/Débito)"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Install <strong>WooCommerce Stripe Gateway</strong> from Plugins → Add New"
+msgstr ""
+"Instala <strong>WooCommerce Stripe Gateway</strong> desde Plugins → Añadir "
+"nuevo"
+
+#: includes/class-donation-admin.php
+msgid "Go to <strong>WooCommerce → Settings → Payments → Stripe</strong>"
+msgstr "Ve a <strong>WooCommerce → Ajustes → Pagos → Stripe</strong>"
+
+#: includes/class-donation-admin.php
+msgid "Enable and add your API keys (test or live)"
+msgstr "Activa y añade tus claves API (test o producción)"
+
+#: includes/class-donation-admin.php
+msgid "Redsys / Bizum (Spain)"
+msgstr "Redsys / Bizum (España)"
+
+#: includes/class-donation-admin.php
+msgid "Install <strong>WooCommerce Redsys Gateway</strong> by José Conti"
+msgstr "Instala <strong>WooCommerce Redsys Gateway</strong> de José Conti"
+
+#: includes/class-donation-admin.php
+msgid "Configure merchant code (FUC), terminal, and secret key"
+msgstr "Configura código de comercio (FUC), terminal y clave secreta"
+
+#: includes/class-donation-admin.php
+msgid "Bizum is included with Redsys plugin"
+msgstr "Bizum viene incluido con el plugin de Redsys"
+
+#: includes/class-donation-admin.php
+msgid "Donation Page"
+msgstr "Página de Donación"
+
+#: includes/class-donation-admin.php
+msgid "The donation page was created automatically at:"
+msgstr "La página de donación se creó automáticamente en:"
+
+#: includes/class-donation-admin.php
+msgid "Manage Donations"
+msgstr "Gestionar Donaciones"
+
+#: includes/class-donation-admin.php
+msgid "<strong>Donations → All Donations:</strong> View all received donations"
+msgstr ""
+"<strong>Donaciones → Todas las donaciones:</strong> Ver todas las donaciones "
+"recibidas"
+
+#: includes/class-donation-admin.php
+msgid ""
+"<strong>Donations → Subscriptions:</strong> Manage recurring subscriptions"
+msgstr ""
+"<strong>Donaciones → Suscripciones:</strong> Gestionar suscripciones "
+"recurrentes"
+
+#: includes/class-donation-admin.php
+msgid ""
+"<strong>Record manual payment:</strong> For SEPA/bank transfers, use "
+"\"Record payment\" button"
+msgstr ""
+"<strong>Registrar pago manual:</strong> Para SEPA/transferencias, usa el "
+"botón \"Registrar pago\""
+
+#: includes/class-donation-admin.php
+msgid "Automatic Emails"
+msgstr "Emails Automáticos"
+
+#: includes/class-donation-admin.php
+msgid "The plugin automatically sends emails for:"
+msgstr "El plugin envía emails automáticamente para:"
+
+#: includes/class-donation-admin.php
+msgid "Event"
+msgstr "Evento"
+
+#: includes/class-donation-admin.php
+msgid "Email Sent"
+msgstr "Email Enviado"
+
+#: includes/class-donation-admin.php
+msgid "Bank transfer donation"
+msgstr "Donación por transferencia"
+
+#: includes/class-donation-admin.php
+msgid "Payment instructions"
+msgstr "Instrucciones de pago"
+
+#: includes/class-donation-admin.php
+msgid "Card payment"
+msgstr "Pago con tarjeta"
+
+#: includes/class-donation-admin.php
+msgid "Instant confirmation"
+msgstr "Confirmación instantánea"
+
+#: includes/class-donation-admin.php
+msgid "Subscription created"
+msgstr "Suscripción creada"
+
+#: includes/class-donation-admin.php
+msgid "Welcome + details"
+msgstr "Bienvenida + detalles"
+
+#: includes/class-donation-admin.php
+msgid "Recurring payment"
+msgstr "Pago recurrente"
+
+#: includes/class-donation-admin.php
+msgid "Charge confirmation"
+msgstr "Confirmación del cargo"
+
+#: includes/class-donation-admin.php
+msgid "Launch Checklist"
+msgstr "Checklist de Lanzamiento"
+
+#: includes/class-donation-admin.php
+msgid "Plugin installed and activated"
+msgstr "Plugin instalado y activado"
+
+#: includes/class-donation-admin.php
+msgid "At least one payment method active"
+msgstr "Al menos un método de pago activo"
+
+#: includes/class-donation-admin.php
+msgid "Donation page accessible"
+msgstr "Página de donación accesible"
+
+#: includes/class-donation-admin.php
+msgid "Test email received correctly"
+msgstr "Email de prueba recibido correctamente"
+
+#: includes/class-donation-admin.php
+msgid "Test donation completed"
+msgstr "Donación de prueba completada"
+
+#: includes/class-donation-admin.php
+msgid "HB Donations"
+msgstr "HB Donaciones"
+
+# ============================================================
+# BANK SETTINGS - CIF
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Organization tax ID (CIF/NIF) - displayed in bank transfer instructions"
+msgstr ""
+"Identificación fiscal de la organización (CIF/NIF) - se muestra en las "
+"instrucciones de transferencia"
+
+#: includes/class-donation-admin.php
+msgid "The name of your bank"
+msgstr "El nombre de tu banco"
+
+#: includes/class-donation-admin.php
+msgid "International Bank Account Number (most important for transfers)"
+msgstr ""
+"Número de Cuenta Bancaria Internacional (lo más importante para "
+"transferencias)"
+
+#: includes/class-donation-admin.php
+msgid "Bank Identifier Code (required for international transfers)"
+msgstr ""
+"Código de Identificación Bancaria (requerido para transferencias "
+"internacionales)"
+
+#: includes/class-donation-admin.php
+msgid ""
+"These bank details will be shown to users who select bank transfer as their "
+"payment method. Make sure all information is correct."
+msgstr ""
+"Estos datos bancarios se mostrarán a los usuarios que seleccionen "
+"transferencia bancaria como método de pago. Asegúrate de que toda la "
+"información sea correcta."
+
+#: includes/class-donation-admin.php
+msgid "The name on the bank account"
+msgstr "El nombre en la cuenta bancaria"
+
+# ============================================================
+# SEPA FORM TRANSLATIONS
+# ============================================================
+#: templates/page-donation.php
+msgid "Enter your International Bank Account Number (IBAN)"
+msgstr "Introduce tu Número de Cuenta Bancaria Internacional (IBAN)"
+
+#: templates/page-donation.php
+msgid "Account Holder Name"
+msgstr "Nombre del Titular de la Cuenta"
+
+#: templates/page-donation.php
+msgid "Full name as it appears on the bank account"
+msgstr "Nombre completo tal como aparece en la cuenta bancaria"
+
+#: templates/page-donation.php
+msgid "Name of the account holder"
+msgstr "Nombre del titular de la cuenta"
+
+#: templates/page-donation.php
+msgid ""
+"After submitting your donation, you will receive a SEPA Direct Debit mandate "
+"form by email that you need to sign and return to us. Your donation will be "
+"processed once we receive the signed mandate."
+msgstr ""
+"Después de enviar tu donación, recibirás un formulario de mandato de "
+"domiciliación bancaria SEPA por correo electrónico que deberás firmar y "
+"devolvernos. Tu donación se procesará una vez que recibamos el mandato "
+"firmado."
+
+#: templates/page-donation.php:553 templates/page-donation.php:563
+msgid "Enter the account holder's name"
+msgstr "Introduce el nombre del titular de la cuenta"
+
+#: includes/emails/handlers/StripeEmailHandler.php:158
+msgid "First Payment Processed - Donation #%s"
+msgstr "Primer Pago Procesado - Donación #%s"
+
+# ============================================================
+# STYLES TAB - PRO Feature (2026-01-27)
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Styles"
+msgstr "Estilos"
+
+#: includes/class-donation-admin.php
+msgid "Primary Color"
+msgstr "Color Principal"
+
+#: includes/class-donation-admin.php
+msgid "Text Color"
+msgstr "Color de Texto"
+
+#: includes/class-donation-admin.php
+msgid "Button Text Color"
+msgstr "Color de Texto de Botones"
+
+#: includes/class-donation-admin.php
+msgid "Font Family"
+msgstr "Tipografía"
+
+#: includes/class-donation-admin.php
+msgid "Button Style"
+msgstr "Estilo de Botón"
+
+#: includes/class-donation-admin.php
+msgid "Reset"
+msgstr "Restablecer"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Used for buttons, active states, checkboxes, and accents. Default: #1d2327"
+msgstr ""
+"Usado para botones, estados activos, checkboxes y acentos. Por defecto: "
+"#1d2327"
+
+#: includes/class-donation-admin.php
+msgid "Main text color for the donation page. Default: #1d2327"
+msgstr ""
+"Color principal del texto en la página de donación. Por defecto: #1d2327"
+
+#: includes/class-donation-admin.php
+msgid "Text color for buttons and active elements. Default: #ffffff"
+msgstr "Color del texto en botones y elementos activos. Por defecto: #ffffff"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Personalize colors and fonts to match your brand. Leave fields empty to "
+"inherit from your WordPress theme."
+msgstr ""
+"Personaliza colores y tipografías para que coincidan con tu marca. Deja los "
+"campos vacíos para heredar de tu tema de WordPress."
+
+#: includes/class-donation-admin.php
+msgid ""
+"Select the font for your donation page. Google Fonts will be loaded "
+"automatically."
+msgstr ""
+"Selecciona la tipografía para tu página de donación. Google Fonts se cargará "
+"automáticamente."
+
+#: includes/class-donation-admin.php
+msgid "Choose how the main donate button appears."
+msgstr "Elige cómo se muestra el botón principal de donar."
+
+#: includes/class-donation-admin.php
+msgid "Inherit from Theme (Recommended)"
+msgstr "Heredar del Tema (Recomendado)"
+
+#: includes/class-donation-admin.php
+msgid "System UI (Native OS fonts)"
+msgstr "System UI (Fuentes nativas del SO)"
+
+#: includes/class-donation-admin.php
+msgid "Sans-serif Fonts"
+msgstr "Fuentes Sans-serif"
+
+#: includes/class-donation-admin.php
+msgid "Serif Fonts"
+msgstr "Fuentes Serif"
+
+#: includes/class-donation-admin.php
+msgid "Solid (filled background)"
+msgstr "Sólido (fondo relleno)"
+
+#: includes/class-donation-admin.php
+msgid "Outline (transparent with border)"
+msgstr "Contorno (transparente con borde)"
+
+#: includes/class-donation-admin.php
+msgid "Preview"
+msgstr "Vista Previa"
+
+#: includes/class-donation-admin.php
+msgid ""
+"This is an approximate preview. The actual appearance may vary slightly."
+msgstr ""
+"Esta es una vista previa aproximada. La apariencia real puede variar "
+"ligeramente."
+
+#: includes/class-donation-admin.php
+msgid "Sample Heading"
+msgstr "Encabezado de Ejemplo"
+
+#: includes/class-donation-admin.php
+msgid ""
+"This is sample body text to show how your text color will appear on the "
+"donation page."
+msgstr ""
+"Este es un texto de ejemplo para mostrar cómo aparecerá el color de texto en "
+"la página de donación."
+
+# ============================================================
+# ADMIN PANEL - Additional Strings
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "HB Donations PRO"
+msgstr "HB Donaciones PRO"
+
+#: includes/class-donation-admin.php
+msgid "System Info"
+msgstr "Info del Sistema"
+
+#: includes/class-donation-admin.php
+msgid "Plugin Version:"
+msgstr "Versión del Plugin:"
+
+#: includes/class-donation-admin.php
+msgid "Database Version:"
+msgstr "Versión de Base de Datos:"
+
+#: includes/class-donation-admin.php
+msgid "(Update to v%d required)"
+msgstr "(Actualización a v%d requerida)"
+
+#: includes/class-donation-admin.php
+msgid "Up to date"
+msgstr "Actualizado"
+
+#: includes/class-donation-admin.php
+msgid "Donation Page Slug:"
+msgstr "Slug de Página de Donación:"
+
+#: includes/class-donation-admin.php
+msgid "Donation Page URL:"
+msgstr "URL de Página de Donación:"
+
+#: includes/class-donation-admin.php
+msgid "View Page"
+msgstr "Ver Página"
+
+#: includes/class-donation-admin.php
+msgid "Current Environment:"
+msgstr "Entorno Actual:"
+
+#: includes/class-donation-admin.php
+msgid "Test/Development"
+msgstr "Test/Desarrollo"
+
+#: includes/class-donation-admin.php
+msgid "Production"
+msgstr "Producción"
+
+#: includes/class-donation-admin.php
+msgid "Credit/Debit Card Payments:"
+msgstr "Pagos con Tarjeta:"
+
+#: includes/class-donation-admin.php
+msgid "Bank Account Configured:"
+msgstr "Cuenta Bancaria Configurada:"
+
+#: includes/class-donation-admin.php
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/class-donation-admin.php
+msgid "No"
+msgstr "No"
+
+#: includes/class-donation-admin.php
+msgid "Version:"
+msgstr "Versión:"
+
+#: includes/class-donation-admin.php
+msgid "FREE Version"
+msgstr "Versión GRATUITA"
+
+#: includes/class-donation-admin.php
+msgid "PRO Version Active"
+msgstr "Versión PRO Activa"
+
+#: includes/class-donation-admin.php
+msgid "Upgrade to PRO"
+msgstr "Actualizar a PRO"
+
+#: includes/class-donation-admin.php
+msgid "Upgrade to PRO Now"
+msgstr "Actualizar a PRO Ahora"
+
+#: includes/class-donation-admin.php
+msgid "PRO Benefits"
+msgstr "Beneficios PRO"
+
+#: includes/class-donation-admin.php
+msgid "Recurring donations (monthly, quarterly, annual)"
+msgstr "Donaciones recurrentes (mensual, trimestral, anual)"
+
+#: includes/class-donation-admin.php
+msgid "SEPA Direct Debit, Redsys, Bizum"
+msgstr "Domiciliación SEPA, Redsys, Bizum"
+
+#: includes/class-donation-admin.php
+msgid "Tax deduction certificates"
+msgstr "Certificados de desgravación fiscal"
+
+#: includes/class-donation-admin.php
+msgid "Full subscription management"
+msgstr "Gestión completa de suscripciones"
+
+#: includes/class-donation-admin.php
+msgid "Multiple Countries Support"
+msgstr "Soporte Multi-país"
+
+#: includes/class-donation-admin.php
+msgid "Priority email support"
+msgstr "Soporte prioritario por email"
+
+#: includes/class-donation-admin.php
+msgid "Get PRO Version"
+msgstr "Obtener Versión PRO"
+
+#: includes/class-donation-admin.php
+msgid ""
+"You are using the FREE version with one-time donations via Stripe and bank "
+"transfer. Upgrade to PRO to unlock recurring donations, additional payment "
+"methods, custom page styles, and advanced features."
+msgstr ""
+"Estás usando la versión GRATUITA con donaciones puntuales vía Stripe y "
+"transferencia bancaria. Actualiza a PRO para desbloquear donaciones "
+"recurrentes, métodos de pago adicionales, estilos de página personalizados y "
+"funciones avanzadas."
+
+#: includes/class-donation-admin.php
+msgid "Your License"
+msgstr "Tu Licencia"
+
+#: includes/class-donation-admin.php
+msgid "Manage License"
+msgstr "Gestionar Licencia"
+
+#: includes/class-donation-admin.php
+msgid "Freemius Dashboard"
+msgstr "Panel de Freemius"
+
+#: includes/class-donation-admin.php
+msgid "Contact Support"
+msgstr "Contactar Soporte"
+
+#: includes/class-donation-admin.php
+msgid "Support Forum"
+msgstr "Foro de Soporte"
+
+# ============================================================
+# ADMIN DONATIONS LIST
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "ID"
+msgstr "ID"
+
+#: includes/class-donation-admin.php
+msgid "Donor"
+msgstr "Donante"
+
+#: includes/class-donation-admin.php
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-donation-admin.php
+msgid "Actions"
+msgstr "Acciones"
+
+#: includes/class-donation-admin.php
+msgid "View"
+msgstr "Ver"
+
+#: includes/class-donation-admin.php
+msgid "Donation not found."
+msgstr "Donación no encontrada."
+
+#: includes/class-donation-admin.php
+msgid "No donations found."
+msgstr "No se encontraron donaciones."
+
+#: includes/class-donation-admin.php
+msgid "Donation #%d"
+msgstr "Donación #%d"
+
+#: includes/class-donation-admin.php
+msgid "Order #%d"
+msgstr "Pedido #%d"
+
+#: includes/class-donation-admin.php
+msgid "View Subscription #%d"
+msgstr "Ver Suscripción #%d"
+
+#: includes/class-donation-admin.php
+msgid "View Subscription"
+msgstr "Ver Suscripción"
+
+#: includes/class-donation-admin.php
+msgid "Filtering by Subscription #%d"
+msgstr "Filtrando por Suscripción #%d"
+
+#: includes/class-donation-admin.php
+msgid "Clear Filter"
+msgstr "Limpiar Filtro"
+
+#: includes/class-donation-admin.php
+msgid "← Back to Donations"
+msgstr "← Volver a Donaciones"
+
+# ============================================================
+# DONATION DETAILS
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Donation Information"
+msgstr "Información de la Donación"
+
+#: includes/class-donation-admin.php
+msgid "Donation ID:"
+msgstr "ID de Donación:"
+
+#: includes/class-donation-admin.php
+msgid "UUID:"
+msgstr "UUID:"
+
+#: includes/class-donation-admin.php
+msgid "Status:"
+msgstr "Estado:"
+
+#: includes/class-donation-admin.php
+msgid "Payment Intent ID:"
+msgstr "ID de Payment Intent:"
+
+#: includes/class-donation-admin.php
+msgid "Created:"
+msgstr "Creado:"
+
+#: includes/class-donation-admin.php
+msgid "Updated:"
+msgstr "Actualizado:"
+
+#: includes/class-donation-admin.php
+msgid "Name:"
+msgstr "Nombre:"
+
+#: includes/class-donation-admin.php
+msgid "Email:"
+msgstr "Email:"
+
+#: includes/class-donation-admin.php
+msgid "Phone:"
+msgstr "Teléfono:"
+
+#: includes/class-donation-admin.php
+msgid "NIF/Tax ID:"
+msgstr "NIF/CIF:"
+
+#: includes/class-donation-admin.php
+msgid "Address:"
+msgstr "Dirección:"
+
+#: includes/class-donation-admin.php
+msgid "WooCommerce Order:"
+msgstr "Pedido WooCommerce:"
+
+#: includes/class-donation-admin.php
+msgid "View WooCommerce Order"
+msgstr "Ver Pedido WooCommerce"
+
+#: includes/class-donation-admin.php
+msgid "Subscription:"
+msgstr "Suscripción:"
+
+#: includes/class-donation-admin.php
+msgid "This donation is part of a recurring subscription."
+msgstr "Esta donación es parte de una suscripción recurrente."
+
+# ============================================================
+# SETTINGS PAGE - General Tab
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "General"
+msgstr "General"
+
+#: includes/class-donation-admin.php
+msgid "Content"
+msgstr "Contenido"
+
+#: includes/class-donation-admin.php
+msgid "Donation System Settings"
+msgstr "Ajustes del Sistema de Donaciones"
+
+#: includes/class-donation-admin.php
+msgid "Settings saved."
+msgstr "Ajustes guardados."
+
+#: includes/class-donation-admin.php
+msgid "Operating Country"
+msgstr "País de Operación"
+
+#: includes/class-donation-admin.php
+msgid ""
+"The country where your organization operates. This determines which document "
+"validation rules are applied (e.g., DNI/NIF for Spain)."
+msgstr ""
+"El país donde opera tu organización. Esto determina qué reglas de validación "
+"de documentos se aplican (ej: DNI/NIF para España)."
+
+#: includes/class-donation-admin.php
+msgid "Multiple countries are available in PRO version."
+msgstr "Múltiples países disponibles en la versión PRO."
+
+#: includes/class-donation-admin.php
+msgid "Test/Development Mode"
+msgstr "Modo Test/Desarrollo"
+
+#: includes/class-donation-admin.php
+msgid "Enable test mode (shows manual completion button for pending orders)"
+msgstr ""
+"Activar modo test (muestra botón de completar manual para pedidos pendientes)"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Enable this in local/development environments where payment gateways cannot "
+"send webhooks. In production, keep this disabled."
+msgstr ""
+"Activa esto en entornos locales/desarrollo donde las pasarelas de pago no "
+"pueden enviar webhooks. En producción, mantenlo desactivado."
+
+#: includes/class-donation-admin.php
+msgid ""
+"This is the FREE version. Development mode settings are for local testing "
+"only."
+msgstr ""
+"Esta es la versión GRATUITA. Los ajustes del modo desarrollo son solo para "
+"pruebas locales."
+
+#: includes/class-donation-admin.php
+msgid "Development Mode Active"
+msgstr "Modo Desarrollo Activo"
+
+#: includes/class-donation-admin.php
+msgid ""
+"This panel only appears in development (WP_DEBUG enabled). This is for "
+"developer use only."
+msgstr ""
+"Este panel solo aparece en desarrollo (WP_DEBUG activado). Es solo para uso "
+"de desarrolladores."
+
+#: includes/class-donation-admin.php
+msgid "Donation Amounts"
+msgstr "Cantidades de Donación"
+
+#: includes/class-donation-admin.php
+msgid "Preset Amounts (€)"
+msgstr "Cantidades Predefinidas (€)"
+
+#: includes/class-donation-admin.php
+msgid "Comma-separated list of preset donation amounts. Example: 10,20,50,100"
+msgstr ""
+"Lista de cantidades predefinidas separadas por comas. Ejemplo: 10,20,50,100"
+
+#: includes/class-donation-admin.php
+msgid "Custom Amount Option"
+msgstr "Opción de Cantidad Personalizada"
+
+#: includes/class-donation-admin.php
+msgid "Allow users to enter their own donation amount"
+msgstr "Permitir a los usuarios introducir su propia cantidad"
+
+#: includes/class-donation-admin.php
+msgid "Enable/disable custom amounts"
+msgstr "Activar/desactivar cantidades personalizadas"
+
+#: includes/class-donation-admin.php
+msgid "Minimum donation amount"
+msgstr "Cantidad mínima de donación"
+
+#: includes/class-donation-admin.php
+msgid "Frequencies"
+msgstr "Frecuencias"
+
+#: includes/class-donation-admin.php
+msgid "Available Frequencies"
+msgstr "Frecuencias Disponibles"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Select which frequency options to display on the donation page. At least one "
+"must be selected."
+msgstr ""
+"Selecciona qué opciones de frecuencia mostrar en la página de donación. Al "
+"menos una debe estar seleccionada."
+
+#: includes/class-donation-admin.php
+msgid "PUNTUAL (One-time)"
+msgstr "PUNTUAL"
+
+#: includes/class-donation-admin.php
+msgid "MENSUAL (Monthly)"
+msgstr "MENSUAL"
+
+#: includes/class-donation-admin.php
+msgid "TRIMESTRAL (Quarterly)"
+msgstr "TRIMESTRAL"
+
+#: includes/class-donation-admin.php
+msgid "SEMESTRAL (Biannual)"
+msgstr "SEMESTRAL"
+
+#: includes/class-donation-admin.php
+msgid "ANUAL (Annual)"
+msgstr "ANUAL"
+
+#: includes/class-donation-admin.php
+msgid "At least one frequency must be selected"
+msgstr "Al menos una frecuencia debe estar seleccionada"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Recurring donation frequencies (monthly, quarterly, biannual, annual) are "
+"available in the PRO version."
+msgstr ""
+"Las frecuencias de donación recurrente (mensual, trimestral, semestral, "
+"anual) están disponibles en la versión PRO."
+
+# ============================================================
+# SETTINGS PAGE - Content Tab
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Content Settings"
+msgstr "Ajustes de Contenido"
+
+#: includes/class-donation-admin.php
+msgid "Hero Title"
+msgstr "Título Hero"
+
+#: includes/class-donation-admin.php
+msgid "Main title displayed in the hero section"
+msgstr "Título principal mostrado en la sección hero"
+
+#: includes/class-donation-admin.php
+msgid "Gracias por tu donación"
+msgstr "Gracias por tu donación"
+
+#: includes/class-donation-admin.php
+msgid "Hero Background Image"
+msgstr "Imagen de Fondo Hero"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Background image for the hero section \"Ayúdanos a seguir ayudando\". Leave "
+"empty for default gradient."
+msgstr ""
+"Imagen de fondo para la sección hero. Déjalo vacío para usar el gradiente "
+"por defecto."
+
+#: includes/class-donation-admin.php
+msgid "Upload Hero Image"
+msgstr "Subir Imagen Hero"
+
+#: includes/class-donation-admin.php
+msgid "Preview:"
+msgstr "Vista previa:"
+
+#: includes/class-donation-admin.php
+msgid "Introduction Text"
+msgstr "Texto de Introducción"
+
+#: includes/class-donation-admin.php
+msgid "Introductory paragraph below the hero. HTML allowed (strong, em, a)."
+msgstr ""
+"Párrafo introductorio debajo del hero. Se permite HTML (strong, em, a)."
+
+#: includes/class-donation-admin.php
+msgid "Amount Info Section"
+msgstr "Sección Info de Cantidad"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Configure the information section displayed next to the donation amount "
+"selector."
+msgstr ""
+"Configura la sección de información mostrada junto al selector de cantidad "
+"de donación."
+
+#: includes/class-donation-admin.php
+msgid "Info Section Title"
+msgstr "Título de Sección Info"
+
+#: includes/class-donation-admin.php
+msgid "Main title displayed in the amount info section."
+msgstr "Título principal mostrado en la sección de información de cantidad."
+
+#: includes/class-donation-admin.php
+msgid "Info Section Subtitle"
+msgstr "Subtítulo de Sección Info"
+
+#: includes/class-donation-admin.php
+msgid "Subtitle text displayed below the title."
+msgstr "Texto de subtítulo mostrado debajo del título."
+
+#: includes/class-donation-admin.php
+msgid "Info Section Image"
+msgstr "Imagen de Sección Info"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Upload an image or SVG icon for the info section. Leave empty to use default "
+"icon."
+msgstr ""
+"Sube una imagen o icono SVG para la sección de información. Déjalo vacío "
+"para usar el icono por defecto."
+
+#: includes/class-donation-admin.php
+msgid "Upload Info Section Image"
+msgstr "Subir Imagen de Sección Info"
+
+#: includes/class-donation-admin.php
+msgid "Upload Image"
+msgstr "Subir Imagen"
+
+#: includes/class-donation-admin.php
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+#: includes/class-donation-admin.php
+msgid "Media library not loaded. Please refresh the page."
+msgstr "Librería de medios no cargada. Por favor recarga la página."
+
+# ============================================================
+# SETTINGS PAGE - Bank Account Tab
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Bank Account"
+msgstr "Cuenta Bancaria"
+
+#: includes/class-donation-admin.php
+msgid "Organization details"
+msgstr "Datos de la organización"
+
+#: includes/class-donation-admin.php
+msgid "CIF/NIF"
+msgstr "CIF/NIF"
+
+#: includes/class-donation-admin.php
+msgid "The name of the account holder (person or organization)"
+msgstr "El nombre del titular de la cuenta (persona u organización)"
+
+#: includes/class-donation-admin.php
+msgid "IBAN / Account number"
+msgstr "IBAN / Número de cuenta"
+
+#: includes/class-donation-admin.php
+msgid "BIC/SWIFT code"
+msgstr "Código BIC/SWIFT"
+
+#: includes/class-donation-admin.php
+msgid "Account Number"
+msgstr "Número de cuenta"
+
+#: includes/class-donation-admin.php
+msgid "Local account number (optional, IBAN is preferred)"
+msgstr "Número de cuenta local (opcional, se prefiere IBAN)"
+
+#: includes/class-donation-admin.php
+msgid "(You can use test bank details in test mode)"
+msgstr "(Puedes usar datos bancarios de prueba en modo test)"
+
+# ============================================================
+# SETTINGS PAGE - Recurring Payments Tab (PRO)
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Recurring Payments"
+msgstr "Pagos Recurrentes"
+
+#: includes/class-donation-admin.php
+msgid "Recurring Payment Methods"
+msgstr "Métodos de Pago Recurrentes"
+
+#: includes/class-donation-admin.php
+msgid "Recurring Donations"
+msgstr "Donaciones Recurrentes"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Configure which payment methods can be used for recurring donations "
+"(monthly, quarterly, biannual, annual)."
+msgstr ""
+"Configura qué métodos de pago pueden usarse para donaciones recurrentes "
+"(mensual, trimestral, semestral, anual)."
+
+#: includes/class-donation-admin.php
+msgid ""
+"When a user selects a recurring frequency (monthly, quarterly, etc.), only "
+"the enabled payment methods will be available."
+msgstr ""
+"Cuando un usuario selecciona una frecuencia recurrente (mensual, trimestral, "
+"etc.), solo estarán disponibles los métodos de pago habilitados."
+
+#: includes/class-donation-admin.php
+msgid "One-time Donations"
+msgstr "Donaciones Puntuales"
+
+#: includes/class-donation-admin.php
+msgid ""
+"For one-time donations, all configured WooCommerce payment methods will be "
+"available."
+msgstr ""
+"Para donaciones puntuales, todos los métodos de pago configurados en "
+"WooCommerce estarán disponibles."
+
+#: includes/class-donation-admin.php
+msgid "Stripe (Automatic)"
+msgstr "Stripe (Automático)"
+
+#: includes/class-donation-admin.php
+msgid "Enable recurring donations with Stripe"
+msgstr "Activar donaciones recurrentes con Stripe"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Stripe will automatically charge the customer's card at the selected "
+"frequency."
+msgstr ""
+"Stripe cobrará automáticamente en la tarjeta del cliente según la frecuencia "
+"seleccionada."
+
+#: includes/class-donation-admin.php
+msgid ""
+"Recurring payment methods configuration is available in the PRO version."
+msgstr ""
+"La configuración de métodos de pago recurrentes está disponible en la "
+"versión PRO."
+
+#: includes/class-donation-admin.php
+msgid "SEPA / Redsys / Bizum"
+msgstr "SEPA / Redsys / Bizum"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Configure these additional payment methods in <strong>Donations → Settings → "
+"Recurring Payments</strong>."
+msgstr ""
+"Configura estos métodos de pago adicionales en <strong>Donaciones → Ajustes "
+"→ Pagos Recurrentes</strong>."
+
+#: includes/class-donation-admin.php
+msgid "SEPA Direct Debit Information"
+msgstr "Información de Domiciliación SEPA"
+
+#: includes/class-donation-admin.php
+msgid ""
+"You will manually process SEPA direct debits through your bank. The donor "
+"must sign a SEPA mandate."
+msgstr ""
+"Procesarás manualmente las domiciliaciones SEPA a través de tu banco. El "
+"donante debe firmar un mandato SEPA."
+
+#: includes/class-donation-admin.php
+msgid "Enable recurring donations with SEPA Direct Debit (Manual)"
+msgstr "Activar donaciones recurrentes con Domiciliación SEPA (Manual)"
+
+#: includes/class-donation-admin.php
+msgid "Redsys (TPV Virtual)"
+msgstr "Redsys (TPV Virtual)"
+
+#: includes/class-donation-admin.php
+msgid "Enable recurring donations with Redsys"
+msgstr "Activar donaciones recurrentes con Redsys"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Redsys must be configured for recurring payments (tokenization). Contact "
+"your bank to enable this feature."
+msgstr ""
+"Redsys debe estar configurado para pagos recurrentes (tokenización). "
+"Contacta con tu banco para activar esta función."
+
+#: includes/class-donation-admin.php
+msgid ""
+"This feature requires additional development and Redsys recurring payment "
+"setup."
+msgstr ""
+"Esta función requiere desarrollo adicional y configuración de pagos "
+"recurrentes en Redsys."
+
+#: includes/class-donation-admin.php
+msgid "Enable recurring donations with Bizum"
+msgstr "Activar donaciones recurrentes con Bizum"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Bizum must support recurring payments. Check with your payment provider."
+msgstr ""
+"Bizum debe soportar pagos recurrentes. Consulta con tu proveedor de pagos."
+
+#: includes/class-donation-admin.php
+msgid ""
+"This feature requires additional development and Bizum recurring payment "
+"support."
+msgstr ""
+"Esta función requiere desarrollo adicional y soporte de pagos recurrentes de "
+"Bizum."
+
+#: includes/class-donation-admin.php
+msgid ""
+"Stripe and SEPA Manual are fully supported. Redsys and Bizum require "
+"additional development."
+msgstr ""
+"Stripe y SEPA Manual están completamente soportados. Redsys y Bizum "
+"requieren desarrollo adicional."
+
+#: includes/class-donation-admin.php
+msgid "SEPA Direct Debit, Redsys, and Bizum are available in the PRO version."
+msgstr ""
+"Domiciliación SEPA, Redsys y Bizum están disponibles en la versión PRO."
+
+# ============================================================
+# SUBSCRIPTIONS PAGE
+# ============================================================
+#: includes/class-subscription-admin.php
+msgid "Subscriptions"
+msgstr "Suscripciones"
+
+#: includes/class-subscription-admin.php
+msgid "All"
+msgstr "Todas"
+
+#: includes/class-subscription-admin.php
+msgid "Active"
+msgstr "Activas"
+
+#: includes/class-subscription-admin.php
+msgid "Cancelled"
+msgstr "Canceladas"
+
+#: includes/class-subscription-admin.php
+msgid "SEPA Manual"
+msgstr "SEPA Manual"
+
+#: includes/class-subscription-admin.php
+msgid "Stripe"
+msgstr "Stripe"
+
+#: includes/class-subscription-admin.php
+msgid "Subscription"
+msgstr "Suscripción"
+
+#: includes/class-subscription-admin.php
+msgid "No subscriptions found."
+msgstr "No se encontraron suscripciones."
+
+#: includes/class-subscription-admin.php
+msgid "Invalid subscription."
+msgstr "Suscripción inválida."
+
+#: includes/class-subscription-admin.php
+msgid "Subscription not found."
+msgstr "Suscripción no encontrada."
+
+#: includes/class-subscription-admin.php
+msgid "Payment History"
+msgstr "Historial de Pagos"
+
+#: includes/class-subscription-admin.php
+msgid "Cancel Subscription"
+msgstr "Cancelar Suscripción"
+
+#: includes/class-subscription-admin.php
+msgid "Are you sure you want to cancel this subscription?"
+msgstr "¿Estás seguro de que quieres cancelar esta suscripción?"
+
+# ============================================================
+# UPGRADE / PRO FEATURES
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "How Upgrade Works"
+msgstr "Cómo Funciona la Actualización"
+
+#: includes/class-donation-admin.php
+msgid "Click \"Upgrade to PRO\" button"
+msgstr "Haz clic en el botón \"Actualizar a PRO\""
+
+#: includes/class-donation-admin.php
+msgid "Complete secure payment via Freemius"
+msgstr "Completa el pago seguro vía Freemius"
+
+#: includes/class-donation-admin.php
+msgid "Download and install the PRO version"
+msgstr "Descarga e instala la versión PRO"
+
+#: includes/class-donation-admin.php
+msgid "All PRO features unlock automatically!"
+msgstr "¡Todas las funciones PRO se desbloquean automáticamente!"
+
+#: includes/class-donation-admin.php
+msgid "Secure Payment:"
+msgstr "Pago Seguro:"
+
+#: includes/class-donation-admin.php
+msgid ""
+"All transactions are processed securely through Freemius, a trusted platform "
+"used by thousands of WordPress plugins. Your payment information is never "
+"stored on this site."
+msgstr ""
+"Todas las transacciones se procesan de forma segura a través de Freemius, "
+"una plataforma de confianza utilizada por miles de plugins de WordPress. Tu "
+"información de pago nunca se almacena en este sitio."
+
+#: includes/class-donation-admin.php
+msgid "PRO Feature"
+msgstr "Función PRO"
+
+#: includes/class-donation-admin.php
+msgid "Available in PRO version"
+msgstr "Disponible en versión PRO"
+
+#: includes/class-donation-admin.php
+msgid "PRO Feature:"
+msgstr "Función PRO:"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Unlock all PRO features and take your donation system to the next level."
+msgstr ""
+"Desbloquea todas las funciones PRO y lleva tu sistema de donaciones al "
+"siguiente nivel."
+
+#: includes/class-donation-admin.php
+msgid "Features Comparison"
+msgstr "Comparación de Funciones"
+
+#: includes/class-donation-admin.php
+msgid "Feature"
+msgstr "Función"
+
+#: includes/class-donation-admin.php
+msgid "FREE"
+msgstr "GRATIS"
+
+#: includes/class-donation-admin.php
+msgid "PRO"
+msgstr "PRO"
+
+#: includes/class-donation-admin.php
+msgid "FREE & PRO"
+msgstr "GRATIS y PRO"
+
+#: includes/class-donation-admin.php
+msgid "Predefined amounts (e.g., 10, 20, 50)"
+msgstr "Cantidades predefinidas (ej: 10, 20, 50)"
+
+#: includes/class-donation-admin.php
+msgid "Monthly, quarterly, biannual, annual"
+msgstr "Mensual, trimestral, semestral, anual"
+
+#: includes/class-donation-admin.php
+msgid "PRO Payment Methods:"
+msgstr "Métodos de Pago PRO:"
+
+#: includes/class-donation-admin.php
+msgid "Spanish payment methods"
+msgstr "Métodos de pago españoles"
+
+#: includes/class-donation-admin.php
+msgid "European bank accounts"
+msgstr "Cuentas bancarias europeas"
+
+#: includes/class-donation-admin.php
+msgid "Tax Deduction Certificates"
+msgstr "Certificados de Desgravación Fiscal"
+
+#: includes/class-donation-admin.php
+msgid "Subscription Management"
+msgstr "Gestión de Suscripciones"
+
+#: includes/class-donation-admin.php
+msgid "Admin panel for recurring subscriptions"
+msgstr "Panel de administración para suscripciones recurrentes"
+
+#: includes/class-donation-admin.php
+msgid "Configure for different countries"
+msgstr "Configurar para diferentes países"
+
+#: includes/class-donation-admin.php
+msgid "Custom Page Styles"
+msgstr "Estilos de Página Personalizados"
+
+#: includes/class-donation-admin.php
+msgid "Customize colors, fonts, and button styles"
+msgstr "Personalizar colores, fuentes y estilos de botones"
+
+#: includes/class-donation-admin.php
+msgid "Custom page styles (colors, fonts)"
+msgstr "Estilos de página personalizados (colores, fuentes)"
+
+#: includes/class-donation-admin.php
+msgid "Spain only in FREE"
+msgstr "Solo España en GRATIS"
+
+#: includes/class-donation-admin.php
+msgid "Email Notifications"
+msgstr "Notificaciones por Email"
+
+#: includes/class-donation-admin.php
+msgid "Customize Donation Page Appearance"
+msgstr "Personalizar Apariencia de Página de Donación"
+
+# ============================================================
+# GETTING STARTED GUIDE - Additional
+# ============================================================
+#: includes/class-donation-admin.php
+msgid ""
+"You are using the PRO version with access to all advanced features. This "
+"guide will help you configure everything."
+msgstr ""
+"Estás usando la versión PRO con acceso a todas las funciones avanzadas. Esta "
+"guía te ayudará a configurarlo todo."
+
+#: includes/class-donation-admin.php
+msgid ""
+"You are using the FREE version. Upgrade to PRO for recurring donations, "
+"multiple payment methods, tax deduction, custom styles, and more."
+msgstr ""
+"Estás usando la versión GRATUITA. Actualiza a PRO para donaciones "
+"recurrentes, múltiples métodos de pago, desgravación fiscal, estilos "
+"personalizados y más."
+
+#: includes/class-donation-admin.php
+msgid ""
+"Thank you for using the PRO version! You have access to all premium features "
+"including recurring donations, multiple payment methods, tax deduction "
+"certificates, subscription management, and custom page styles."
+msgstr ""
+"¡Gracias por usar la versión PRO! Tienes acceso a todas las funciones "
+"premium incluyendo donaciones recurrentes, múltiples métodos de pago, "
+"certificados de desgravación fiscal, gestión de suscripciones y estilos de "
+"página personalizados."
+
+#: includes/class-donation-admin.php
+msgid ""
+"You have access to all PRO features: Recurring donations, Multiple payment "
+"methods (SEPA, Redsys, Bizum), Tax deduction, Multi-country support, Custom "
+"styles, and more."
+msgstr ""
+"Tienes acceso a todas las funciones PRO: Donaciones recurrentes, Múltiples "
+"métodos de pago (SEPA, Redsys, Bizum), Desgravación fiscal, Soporte multi-"
+"país, Estilos personalizados y más."
+
+#: includes/class-donation-admin.php
+msgid ""
+"Your PRO license is active. You can manage your license, view your "
+"subscription details, and download updates from your account."
+msgstr ""
+"Tu licencia PRO está activa. Puedes gestionar tu licencia, ver los detalles "
+"de tu suscripción y descargar actualizaciones desde tu cuenta."
+
+#: includes/class-donation-admin.php
+msgid "Managing Donations"
+msgstr "Gestión de Donaciones"
+
+#: includes/class-donation-admin.php
+msgid "Donations → All Donations:"
+msgstr "Donaciones → Todas las donaciones:"
+
+#: includes/class-donation-admin.php
+msgid "View, filter, and search all received donations"
+msgstr "Ver, filtrar y buscar todas las donaciones recibidas"
+
+#: includes/class-donation-admin.php
+msgid "Donations → Subscriptions:"
+msgstr "Donaciones → Suscripciones:"
+
+#: includes/class-donation-admin.php
+msgid ""
+"Manage recurring subscriptions, view payment history, cancel/pause "
+"subscriptions"
+msgstr ""
+"Gestionar suscripciones recurrentes, ver historial de pagos, cancelar/pausar "
+"suscripciones"
+
+#: includes/class-donation-admin.php
+msgid ""
+"The donation page was created automatically when you activated the plugin:"
+msgstr "La página de donación se creó automáticamente al activar el plugin:"
+
+#: includes/class-donation-admin.php
+msgid "Page not found."
+msgstr "Página no encontrada."
+
+#: includes/class-donation-admin.php
+msgid "Go to <strong>Donations → Settings</strong> to recreate it."
+msgstr "Ve a <strong>Donaciones → Ajustes</strong> para recrearla."
+
+#: includes/class-donation-admin.php
+msgid "Warning:"
+msgstr "Advertencia:"
+
+#: includes/class-donation-admin.php
+msgid "Need Help?"
+msgstr "¿Necesitas Ayuda?"
+
+#: includes/class-donation-admin.php
+msgid "If you have questions or need assistance, we are here to help."
+msgstr ""
+"Si tienes preguntas o necesitas asistencia, estamos aquí para ayudarte."
+
+# ============================================================
+# VALIDATION MESSAGES
+# ============================================================
+#: includes/validators/class-spanish-document-validator.php
+msgid "Document number is required"
+msgstr "El número de documento es obligatorio"
+
+#: includes/validators/class-spanish-document-validator.php
+msgid ""
+"Document number contains invalid characters. Use only letters, numbers, "
+"spaces, hyphens, and dots."
+msgstr ""
+"El número de documento contiene caracteres inválidos. Usa solo letras, "
+"números, espacios, guiones y puntos."
+
+#: includes/validators/class-spanish-document-validator.php
+msgid "Document number must be between %d and %d characters"
+msgstr "El número de documento debe tener entre %d y %d caracteres"
+
+#: includes/validators/class-spanish-document-validator.php
+msgid ""
+"Invalid document format. Use format: DNI (12345678A), NIE (X1234567A) or CIF "
+"(A1234567B)"
+msgstr ""
+"Formato de documento inválido. Usa el formato: DNI (12345678A), NIE "
+"(X1234567A) o CIF (A1234567B)"
+
+#: includes/validators/class-spanish-document-validator.php
+msgid "Format: DNI (12345678A), NIE (X1234567A) or CIF (A1234567B)"
+msgstr "Formato: DNI (12345678A), NIE (X1234567A) o CIF (A1234567B)"
+
+#: includes/validators/class-spanish-document-validator.php
+msgid "The DNI letter is incorrect"
+msgstr "La letra del DNI es incorrecta"
+
+#: includes/validators/class-spanish-document-validator.php
+msgid "The NIE letter is incorrect"
+msgstr "La letra del NIE es incorrecta"
+
+#: templates/page-donation.php
+msgid "Invalid phone format. Use 9 digits (e.g., 612345678 or +34 612345678)"
+msgstr ""
+"Formato de teléfono inválido. Usa 9 dígitos (ej: 612345678 o +34 612345678)"
+
+#: templates/page-donation.php
+msgid "Format: 9 digits (e.g., 612345678 or +34 612345678)"
+msgstr "Formato: 9 dígitos (ej: 612345678 o +34 612345678)"
+
+#: templates/page-donation.php
+msgid "Enter your %s"
+msgstr "Introduce tu %s"
+
+# ============================================================
+# MISC STRINGS
+# ============================================================
+#: includes/class-donation-admin.php
+msgid "Completed"
+msgstr "Completado"
+
+#: includes/class-donation-admin.php
+msgid "Pending"
+msgstr "Pendiente"
+
+#: includes/class-donation-admin.php
+msgid "Failed"
+msgstr "Fallido"
+
+#: includes/class-donation-admin.php
+msgid "v%d"
+msgstr "v%d"
+
+#: includes/class-donation-admin.php
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/class-donation-admin.php
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: templates/page-donation.php
+msgid "Loading..."
+msgstr "Cargando..."
+
+#: templates/page-donation.php
+msgid "Error loading content."
+msgstr "Error al cargar el contenido."
+
+#: templates/page-donation.php
+msgid "Close"
+msgstr "Cerrar"
+
+#: templates/page-donation.php
+msgid "Address Line 2 (Optional)"
+msgstr "Línea de dirección 2 (Opcional)"
+
+#: simple-donation-system.php
+msgid "Simple Donation Checkout"
+msgstr "Simple Donation Checkout"
+
+#: simple-donation-system.php
+msgid "requires WooCommerce to be installed and active."
+msgstr "requiere que WooCommerce esté instalado y activo."
+
+#: simple-donation-system.php
+msgid "Install WooCommerce"
+msgstr "Instalar WooCommerce"
+
+#: simple-donation-system.php
+msgid ""
+"Simple Donation Checkout requires WooCommerce to be installed and active. "
+"Please install WooCommerce first."
+msgstr ""
+"Simple Donation Checkout requiere que WooCommerce esté instalado y activo. "
+"Por favor instala WooCommerce primero."
+
+#: simple-donation-system.php
+msgid "Plugin Activation Error"
+msgstr "Error de Activación del Plugin"
+
+#: simple-donation-system.php
+msgid ""
+"The slug \"/donation/\" was already in use. Your donation page has been "
+"created at \"/%s/\" instead."
+msgstr ""
+"El slug \"/donation/\" ya estaba en uso. Tu página de donación se ha creado "
+"en \"/%s/\" en su lugar."
+
+#: simple-donation-system.php
+msgid ""
+"WooCommerce Stripe Gateway is not installed. Credit/Debit card payments will "
+"not be available."
+msgstr ""
+"WooCommerce Stripe Gateway no está instalado. Los pagos con tarjeta de "
+"crédito/débito no estarán disponibles."
+
+#: simple-donation-system.php
+msgid "WooCommerce Stripe Gateway is installed but not enabled."
+msgstr "WooCommerce Stripe Gateway está instalado pero no está activado."
+
+#: simple-donation-system.php
+msgid "Install Stripe Gateway"
+msgstr "Instalar Stripe Gateway"
+
+#: simple-donation-system.php
+msgid "Enable Stripe"
+msgstr "Activar Stripe"
+
+#: simple-donation-system.php
+msgid "Configure Stripe"
+msgstr "Configurar Stripe"
+
+#: simple-donation-system.php
+msgid "Stripe API keys are not configured for %s mode."
+msgstr "Las claves API de Stripe no están configuradas para el modo %s."
+
+#: simple-donation-system.php
+msgid "test"
+msgstr "test"
+
+#: simple-donation-system.php
+msgid "live"
+msgstr "producción"
+
+#: simple-donation-system.php
+msgid "Stripe Gateway is properly configured."
+msgstr "Stripe Gateway está configurado correctamente."

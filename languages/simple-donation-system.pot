@@ -1,0 +1,298 @@
+# Copyright (C) 2026 Simple Donation System
+# This file is distributed under the same license as the Simple Donation System package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple Donation System 2.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-donation-system\n"
+"POT-Creation-Date: 2026-01-12 12:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: includes/class-donation-system.php:135
+msgid "Please select an amount"
+msgstr ""
+
+#: includes/class-donation-system.php:136
+msgid "Please select frequency"
+msgstr ""
+
+#: includes/class-donation-system.php:137
+msgid "Please select a payment method"
+msgstr ""
+
+#: includes/class-donation-system.php:138
+msgid "Processing..."
+msgstr ""
+
+#: includes/class-donation-system.php:139
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/class-donation-system.php:320
+msgid "Invalid amount"
+msgstr ""
+
+#: includes/class-donation-system.php:324
+msgid "Invalid email"
+msgstr ""
+
+#: includes/class-donation-system.php:328
+msgid "Please select a payment method"
+msgstr ""
+
+#: includes/class-donation-system.php:385
+msgid "Failed to create donation record"
+msgstr ""
+
+#: includes/class-donation-system.php:401
+msgid "Recurring donations are only available with Credit/Debit Card payment method."
+msgstr ""
+
+#: includes/class-donation-system.php:440
+msgid "Invalid donation or order ID"
+msgstr ""
+
+#: includes/class-donation-system.php:461
+msgid "Donation payment completed"
+msgstr ""
+
+#: includes/class-donation-system.php:463
+msgid "Donation payment failed"
+msgstr ""
+
+#: includes/class-donation-system.php:490
+msgid "Payment confirmed successfully"
+msgstr ""
+
+#: includes/class-donation-system.php:506
+msgid "Stripe gateway not available"
+msgstr ""
+
+#: includes/class-donation-system.php:520
+msgid "Stripe API key not configured"
+msgstr ""
+
+#: includes/class-donation-system.php:530
+msgid "Payment method required"
+msgstr ""
+
+#: includes/class-donation-system.php:545
+msgid "Recurring Donation - %s"
+msgstr ""
+
+#: includes/class-donation-system.php:573
+msgid "Subscription created successfully!"
+msgstr ""
+
+#: includes/class-donation-system.php:607
+msgid "One-time"
+msgstr ""
+
+#: includes/class-donation-system.php:608
+msgid "Monthly"
+msgstr ""
+
+#: includes/class-donation-system.php:609
+msgid "Quarterly"
+msgstr ""
+
+#: includes/class-donation-system.php:610
+msgid "Biannual"
+msgstr ""
+
+#: includes/class-donation-system.php:611
+msgid "Annual"
+msgstr ""
+
+#: includes/class-donation-system.php:646
+msgid "Payment method processing..."
+msgstr ""
+
+#: includes/class-donation-system.php:657
+msgid "Stripe gateway not available"
+msgstr ""
+
+#: includes/class-donation-system.php:671
+msgid "Stripe not configured"
+msgstr ""
+
+#: includes/class-donation-system.php:679
+msgid "Payment method required"
+msgstr ""
+
+#: includes/class-donation-system.php:688
+msgid "Donation #%d - %s"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Make a Donation"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Your donation helps us continue our mission"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Select Amount"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Custom Amount"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Donation Frequency"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Payment Method"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Credit/Debit Card"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Bank Transfer (SEPA)"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Your Information"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "First Name"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Last Name"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Email Address"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Phone Number"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Card Information"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Donate Now"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Thank you for your donation!"
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Your donation has been processed successfully."
+msgstr ""
+
+#: templates/page-donation.php
+msgid "Recurring donations require Credit/Debit Card payment."
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Donation System"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Donations"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "All Donations"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Donation Details"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Donor Information"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Payment Information"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Status"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Amount"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Date"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "General Settings"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Test Mode"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Enable test mode for development"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Bank Account Details"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Account Holder"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "IBAN"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "BIC/SWIFT"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Bank Name"
+msgstr ""
+
+#: includes/class-donation-admin.php
+msgid "Save Changes"
+msgstr ""
+
+#: includes/class-donation-emails.php
+msgid "Thank you for your donation"
+msgstr ""
+
+#: includes/class-donation-emails.php
+msgid "Your donation has been received"
+msgstr ""
+
+#: includes/class-donation-emails.php
+msgid "Donation Receipt"
+msgstr ""
+
+#: includes/class-donation-emails.php
+msgid "New Donation Received"
+msgstr ""
+
+#: includes/class-donation-emails.php
+msgid "A new donation has been received on your website"
+msgstr ""
+
